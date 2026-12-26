@@ -1,15 +1,28 @@
-<h1 align="center">Hi , I'm Joaquín Macías (aka Quinowl) <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=%23C8BE25&size=25&center=true&vCenter=true&width=600&height=100&lines=Videogame+Programmer;Always+Learning"></a>
+ Hey! I am Quino, aka Quinwol 🧔🏻
+
+### 🎮 Games Developer
+
+Video games have been my go-to escape for as long as I can remember. Eventually, playing wasn't enough. So, I decided to create them myself! 🔥
+
+💯 Experienced
+
+![C#](https://img.shields.io/badge/-C%23-239120?style=flat&logo=sharp&logoColor=ffffff)
+![Unity](https://img.shields.io/badge/-Unity-000?style=flat&logo=unity&logoColor=ffffff)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=ffffff)
+
+---
+
+## ✨ More about me
+🕹️ Video games have been my go-to escape for as long as I can remember. Everything started on a Nintendo DS with Pokémon Pearl, and I haven't stopped since. Now, whenever I play, I can't help but analyze how things are built and try to recreate the mechanics that catch my eye.
+
+⚔️ Favourites: Blasphemous, Minecraft, BioShock, Hollow Knight, Terraria, Super Mario, Zelda: Ocarina of Time, and many more.
+
+🎯 Goal: Never stop learning, craft unique experiences, and share meaningful messages through games.
+
+---
+
+## 📫 Get in touch with me
+
+<p>
+  📧 <a href="mailto:quinowldev@gmail.com" style="text-decoration:none; color:inherit;">quinowldev@gmail.com</a><br>
 </p>
-
-<br>
-	
-## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About me
-
-<picture> <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width = 250px></picture>
-
-<br><br>
-
-<br>
-
